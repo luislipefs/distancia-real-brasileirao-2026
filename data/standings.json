@@ -3,7 +3,7 @@
   "mode": "live",
   "season": 2026,
   "competition": "Série A",
-  "updatedAt": "2026-11-29T00:39:15.648Z",
+  "updatedAt": "2026-11-29T08:47:05.923Z",
   "source": {
     "name": "ESPN",
     "url": "https://www.espn.com.br/futebol/classificacao/_/liga/bra.1",
@@ -68,9 +68,9 @@
       "id": 9967,
       "name": "Bahia",
       "rank": 6,
-      "points": 54,
-      "played": 36,
-      "goalDifference": 4,
+      "points": 57,
+      "played": 37,
+      "goalDifference": 5,
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png"
     },
     {
@@ -141,8 +141,8 @@
       "name": "Botafogo",
       "rank": 14,
       "points": 43,
-      "played": 36,
-      "goalDifference": -11,
+      "played": 37,
+      "goalDifference": -12,
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png"
     },
     {
